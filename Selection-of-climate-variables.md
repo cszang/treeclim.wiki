@@ -36,3 +36,22 @@ We could also select several variable names. Given we supplied climate data with
 dcc(..., selection = .mean(-6:9, c("temp", "sunshine"))
 ```
 to get the means for "temp" and "sunshine" for the months previous June through current September.
+
+The power of this selection model lies in the ability to chain an arbitrary number of these specifications together, using the `+` symbol. To, e.g., calibrate against the March-August mean temperature and May-July precipiation sum, we can use
+
+```r
+dcc(..., selection = .mean(3:8, "temp") + .sum(5:7, "prec"))
+```
+
+Sometimes, it is desireable to exclude months from the calibration, e.g. the dormant season. This can be done either directly by giving the appropriate months like so
+
+```r
+dcc(..., selection = .range(c(-6, -7, -8, -9, 3, 4, 5, 6, 7, 8 ,9)))
+```
+
+or more convenient using bootres2's `exclude_from` function (which can also be abbreviated to `exfr`)
+
+```r
+dcc(..., selection = .range(exfr(-6:9, -10:2)))
+```
+which will result in the same calibration run as the more verbose option above.

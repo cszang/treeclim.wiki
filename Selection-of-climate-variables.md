@@ -61,6 +61,6 @@ which will result in the same calibration run as the more verbose option above.
 
 **CAUTION**
 
-bootres2 will only check for duplicate specifications and remove those. It will, however, not check for the meaningfulness of the user-supplied climate variable selections.
+bootres2 will check for duplicate specifications and remove those. It will, however, not check for the meaningfulness of the user-supplied climate variable selections.
 
 ***

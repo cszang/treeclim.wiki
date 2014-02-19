@@ -20,7 +20,7 @@ or
 ```r
 dcc(..., selection = .sum(-6:9))
 ```
-respectively. If we want to have this done only for specific variables, e.g. building this mean only for temperature, we can select by variable name:
+respectively. The functions `.range`, `.mean` and `.sum` are called _modifiers_ in bootres2. If we want to have this done only for specific variables, e.g. building this mean only for temperature, we can select by variable name:
 
 ```r
 dcc(..., selection = .mean(-6:9, "temp"))

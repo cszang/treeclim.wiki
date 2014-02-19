@@ -57,5 +57,10 @@ dcc(..., selection = .range(exfr(-6:9, -10:2)))
 ```
 which will result in the same calibration run as the more verbose option above.
 
+***
+
 **CAUTION**
+
 bootres2 will only check for duplicate specifications and remove those. It will, however, not check for the meaningfulness of the user-supplied climate variable selections.
+
+***

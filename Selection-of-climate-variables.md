@@ -52,6 +52,7 @@ dcc(..., selection = .range(c(-6, -7, -8, -9, 3, 4, 5, 6, 7, 8 ,9)))
 or more convenient using bootres2's `exclude_from` function (which can also be abbreviated to `exfr`)
 
 ```r
+dcc(..., selection = .range(exclude_from(-6:9, -10:2)))
 dcc(..., selection = .range(exfr(-6:9, -10:2)))
 ```
 which will result in the same calibration run as the more verbose option above.

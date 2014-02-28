@@ -26,7 +26,7 @@ or more explicit
 ```r
 bootres2::dcc(..., selection = .range(-6:9))
 ```
-See here for a detailled description of the new variable selection model.
+See [[Selection of climate variables]] for a detailled description of the new variable selection model.
 
 ### Bootstrapping
 Due to the speed improvements in bootres2, there is no longer a need for disabling bootstrapping. Instead, the `boot` argument now specifies whether the standard (DENDROCLIM2002-style) bootstrap should be performed (`boot = "std"`), or whether exact bootstrapping by circulant embedding like in Dave Meko's [seascorr](http://www.sciencedirect.com/science/article/pii/S009830041100104X) should be performed (`boot = "exact"`). Please note, that in the case of exact bootstrapping, no confidence intervals can be computed. For more information see [[Exact bootstrapping]].

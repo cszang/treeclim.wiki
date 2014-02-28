@@ -29,7 +29,7 @@ bootres2::dcc(..., selection = .range(-6:9))
 See here for a detailled description of the new variable selection model.
 
 ### Bootstrapping
-Due to the speed improvements in bootres2, there is no longer a need for disabling bootstrapping. Instead, the `boot` argument now specifies whether the standard (DENDROCLIM2002-style) bootstrap should be performed (`boot = "std"`), or whether exact bootstrapping by circulant embedding like in Dave Meko's [seascorr](http://www.sciencedirect.com/science/article/pii/S009830041100104X) should be performed (`boot = "exact"`). Please note, that in the case of exact bootstrapping, no confidence intervals can be computed. For more information see Exact bootstrapping.
+Due to the speed improvements in bootres2, there is no longer a need for disabling bootstrapping. Instead, the `boot` argument now specifies whether the standard (DENDROCLIM2002-style) bootstrap should be performed (`boot = "std"`), or whether exact bootstrapping by circulant embedding like in Dave Meko's [seascorr](http://www.sciencedirect.com/science/article/pii/S009830041100104X) should be performed (`boot = "exact"`). Please note, that in the case of exact bootstrapping, no confidence intervals can be computed. For more information see [[Exact bootstrapping]].
 
 ### (m)dcc output
 In bootres2, the `dcc` function returns an object of class `br_dcc`, which is list structure. To get something similar to the `data.frame` (or list of `data.frame`s) returned by (`m`)`dcc` in bootRes 1.X, use `coef` on the function output.

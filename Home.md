@@ -1,8 +1,8 @@
-Welcome to the bootres2 wiki!
+Welcome to the climtree wiki!
 
 # Starting points
 
-* [[Changes from bootRes 1.X]]
+* [[Changes from bootRes]]
 * [[Selection of climate variables]]
 * [[Plotting]]
 * [[Exact bootstrapping]]

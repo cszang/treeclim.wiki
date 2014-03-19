@@ -1,4 +1,4 @@
-bootres2 uses [ggplot2](http://ggplot2.org/) to produce its graphical output. To plot the output from a calibration run is straight forward:
+climtree uses [ggplot2](http://ggplot2.org/) to produce its graphical output. To plot the output from a calibration run is straight forward:
 
 ```r
 data(muc.spruce)

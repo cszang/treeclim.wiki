@@ -1,4 +1,4 @@
-climtree has a flexible interface for selecting climate variables for calibration. This is done using the `selection` parameter of function `dcc`. The simplest case is to use a range of numeric values, like
+treeclim has a flexible interface for selecting climate variables for calibration. This is done using the `selection` parameter of function `dcc`. The simplest case is to use a range of numeric values, like
 
 ```r
 dcc(..., selection = -6:9)
@@ -20,7 +20,7 @@ or
 ```r
 dcc(..., selection = .sum(-6:9))
 ```
-respectively. The functions `.range`, `.mean` and `.sum` are called _aggregation modifiers_ in climtree. If we want to have this aggregation to be done only for specific variables, e.g. building this mean only for temperature, we can select by variable name:
+respectively. The functions `.range`, `.mean` and `.sum` are called _aggregation modifiers_ in treeclim. If we want to have this aggregation to be done only for specific variables, e.g. building this mean only for temperature, we can select by variable name:
 
 ```r
 dcc(..., selection = .mean(-6:9, "temp"))
@@ -49,7 +49,7 @@ Sometimes, it is desireable to exclude months from the calibration, e.g. the dor
 dcc(..., selection = .range(c(-6, -7, -8, -9, 3, 4, 5, 6, 7, 8 ,9)))
 ```
 
-or more convenient using climtree's `exclude_from` function (which can also be abbreviated to `exfr`)
+or more convenient using treeclim's `exclude_from` function (which can also be abbreviated to `exfr`)
 
 ```r
 dcc(..., selection = .range(exclude_from(-6:9, -10:2)))
@@ -61,6 +61,6 @@ which will result in the same calibration run as the more verbose option above.
 
 **CAUTION**
 
-climtree will check for duplicate specifications and remove those. It will, however, not check for the meaningfulness of the user-supplied climate variable selections.
+treeclim will check for duplicate specifications and remove those. It will, however, not check for the meaningfulness of the user-supplied climate variable selections.
 
 ***

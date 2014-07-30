@@ -1,16 +1,16 @@
-climtree uses [ggplot2](http://ggplot2.org/) to produce its graphical output. To plot the output from a calibration run is straight forward:
+treeclim uses [ggplot2](http://ggplot2.org/) to produce its graphical output. To plot the output from a calibration run is straight forward:
 
 ```r
-data(muc.spruce)
-data(muc.clim)
-my_dc <- dcc(muc.spruce, muc.clim)
+data(muc_spruce)
+data(muc_clim)
+my_dc <- dcc(muc_spruce, muc_clim)
 plot(my_dc)
 ```
 
 The same is true for the moving case:
 
 ```r
-my_dc <- dcc(muc.spruce, muc.clim, moving = TRUE, win_size = 40)
+my_dc <- dcc(muc_spruce, muc_clim, moving = TRUE, win_size = 40)
 plot(my_dc)
 ```
 
@@ -18,7 +18,7 @@ Calling `plot` on the output of `dcc` does not actually draw the plot directly, 
 
 ```r
 library(ggplot2)
-my_dc <- dcc(muc.spruce, muc.clim)
+my_dc <- dcc(muc_spruce, muc_clim)
 plot(my_dc) + theme(legend.position = "left")
 ```
 This will place the legend on the left side of the plot, while this

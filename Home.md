@@ -11,5 +11,5 @@ Welcome to the treeclim wiki!
 * [[Significance test for temporal patterns]]
 * [[Seasonal correlations]]
 * [[Evaluation of reconstruction skills]]
-* [[Examples]]
+* [[Example workflow]]
 * [[FAQ]]

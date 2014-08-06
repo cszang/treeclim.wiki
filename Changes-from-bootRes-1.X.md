@@ -1,4 +1,4 @@
-treeclimsurpasses bootRes 1.X in many ways. While aiming at maximum compatibility with your old code, there are some important differences.
+treeclim surpasses bootRes 1.X in many ways. While aiming at maximum compatibility with your old code, there are some important differences.
 
 ### (m)dcc function
 In treeclim, there is no longer a `mdcc` function. Instead, the case of moving functions is also handled by `dcc`, using the `moving` parameter. The meaning of the `boot` parameter has changed (see below). Also, the names of some parameters in the `dcc` function have been changed to be more consistent:

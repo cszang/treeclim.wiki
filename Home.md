@@ -2,8 +2,8 @@ Welcome to the treeclim wiki!
 
 # Starting points
 
-* [[Changes from bootRes 1.X]]
 * [[Getting started]]
+* [[FAQ]]
 * [[Selection of climate variables]]
 * [[Plotting]]
 * [[Significance test for temporal patterns]]
@@ -12,4 +12,4 @@ Welcome to the treeclim wiki!
 * [[Stationary bootstrapping]]
 * [[Exact bootstrapping]]
 * [[Example workflow]]
-* [[FAQ]]
+* [[Changes from bootRes 1.X]]
